@@ -17,7 +17,7 @@ To accomplish this project, we utilized cutting-edge tools and technologies incl
 ![--](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png)
 
 ## Healthcare Insights Dashboard: 
-![Dashboard](https://github.com/thejagadeesh/Analytics-For-Hospitals-Healthcare-Data/assets/114074976/7fbbb79e-9a22-4c70-aae5-7ce1f276869f)
+![Dashboard](https://drive.google.com/file/d/1bl_Qu_gurd3zlih3PF03Dad3W_unqD85/view?usp=sharing)
 
 ## Please find the link below to access the Cognos Analytics Dashboard:
 
@@ -42,7 +42,7 @@ Among the five wards, Ward R recorded the highest number of cases, highlighting 
 Hospital code 26 stands out with a notable surplus of available rooms, surpassing other hospital types. This observation presents valuable insights into the potential for optimizing capacity and enhancing resource utilization effectively.
 ![--](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png)
 ## Outcome
-As the team leader for this project, I effectively coordinated and guided our team through the comprehensive analysis of hospital admissions data. Through collaborative efforts, we generated significant insights into patient demographics, illness severity, admission types, ward distribution, and hospital utilization patterns. The culmination of our work resulted in the development of a robust predictive model capable of estimating the length of stay for each patient on a case-by-case basis. This valuable information equips hospitals with the ability to optimize resource allocation and enhance overall operational efficiency.
+ we generated significant insights into patient demographics, illness severity, admission types, ward distribution, and hospital utilization patterns. The culmination of our work resulted in the development of a robust predictive model capable of estimating the length of stay for each patient on a case-by-case basis. This valuable information equips hospitals with the ability to optimize resource allocation and enhance overall operational efficiency.
 ![--](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png)
 <img src="https://raw.githubusercontent.com/BEPb/BEPb/194bc176c0b3f2ef01a883ff206499b86c5ce72f/assets/Bottom_down.svg" width="4000" height="250" />
 
