@@ -17,12 +17,10 @@ To accomplish this project, we utilized cutting-edge tools and technologies incl
 ![--](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png)
 
 ## Healthcare Insights Dashboard: 
-![Dashboard](https://drive.google.com/file/d/1bl_Qu_gurd3zlih3PF03Dad3W_unqD85/view?usp=sharing)
+(https://drive.google.com/file/d/1bl_Qu_gurd3zlih3PF03Dad3W_unqD85/view?usp=sharing)
 
 ## Please find the link below to access the Cognos Analytics Dashboard:
 
-https://us3.ca.analytics.ibm.com/bi/?perspective=dashboard&pathRef=.my_folders%2FDashboard&action=view&mode=dashboard
-![--](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png)
 ## Key Findings
 Our analysis revealed noteworthy findings that shed light on crucial aspects of hospital operations and patient care, including:
 
